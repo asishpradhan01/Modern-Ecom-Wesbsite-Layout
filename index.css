@@ -1,0 +1,121 @@
+.first-one {
+    font-size: 2rem;
+    margin-right: 1rem;
+}
+
+.p-4 {
+    background: url('shoes.jpg');
+    background-size: cover;
+ background-position: center;
+ height: 90vh;
+
+}
+ .display-4 {
+    color: white;
+ }
+
+ .lead {
+    color: white;
+ }
+
+ .shop-btn {
+    padding: 7px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 10px;
+ }
+
+ .featurette-heading-with {
+    margin-top: 10rem;
+ }
+
+ .bd-placeholder-img {
+    background: url('pexels-skelm.jpg');
+ }
+
+ .pelex-image {
+    width: 450px;
+    height: 500px;
+    border-radius: 10px;
+ }
+
+ .pele {
+    width: 450px;
+    height: 450px;
+    border-radius: 10px;
+ }
+
+ .featurette-heading {
+    margin-top: 10rem;
+ }
+
+ .shop-btn-xel {
+    padding: 7px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 10px;
+ }
+
+ .clients {
+    margin-bottom: 2rem;
+ }
+
+ .people-images {
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+ }
+
+ .shoes {
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+ }
+
+ .feature-icon {
+    border-radius: 10%;
+ }
+
+ .Product-btn {
+    padding: 7px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 10px;
+ }
+
+  
+@media screen and (max-width:600px) {
+    .pelex-image {
+      width: 100%;
+      margin-top: 1rem;
+    }
+
+    .pele {
+      width: 100%;
+      margin-top: 1rem;
+    } 
+
+    .featurette-heading {
+    margin-top: 1rem;
+ }
+
+ .featurette-heading-with {
+    margin-top: 1rem;
+ }
+
+ .p-4 {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+ }
+
+ .py-5 {
+   padding-top: 10px !important;
+ } 
+
+}
+  
